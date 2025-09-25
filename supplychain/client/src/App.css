@@ -1,0 +1,160 @@
+/* App.css */
+.app-container {
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f7f9fc;
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.connect-wallet {
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 20px;
+  background-color: #edf2f7;
+  border-radius: 10px;
+}
+
+.tabs {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  background-color: #e9ecef;
+  cursor: pointer;
+  border-radius: 5px 5px 0 0;
+  transition: background-color 0.3s ease;
+}
+
+.tab:hover {
+  background-color: #d1e7ff;
+}
+
+.tab.active {
+  background-color: #3498db;
+  color: white;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+button:disabled {
+  background-color: #a0c0d6;
+  cursor: not-allowed;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.button-group button {
+  flex: 1;
+}
+
+.barcode-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.barcode-info {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #f1f9ff;
+  border-radius: 5px;
+  text-align: left;
+}
+
+.barcode-info p {
+  margin: 5px 0;
+}
+
+.result {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.medicine-details {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #f1f9ff;
+  border-radius: 5px;
+}
+
+.medicine-details h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.medicine-details p {
+  margin: 5px 0;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
